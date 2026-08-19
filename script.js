@@ -2,13 +2,13 @@ const openBtn = document.getElementById("openBtn");
 const surprise = document.getElementById("surprise");
 const music = document.getElementById("music");
 
-const message = `Adinda, kalau aku boleh meminta satu hal di hari ulang tahunmu,
+const message = `Sayang, kalau aku boleh meminta satu hal di hari ulang tahunmu,
 aku cuma ingin kamu selalu menemukan alasan untuk bahagia.
 
-Tetaplah menjadi Adinda yang aku kenal:
-yang punya senyum yang bisa membuat hari biasa terasa istimewa.
+Tetaplah menjadi Adinda yang kukenal:
+yang selalu punya senyum untuk membuat hari biasa terasa istimewa.
 
-Semoga tahun ini menjadi awal dari banyak cerita indah.
+Semoga kita selalu bisa membuat banyak cerita indah.
 Dan kalau boleh, aku ingin tetap ada di dalam cerita itu. ❤️`;
 
 openBtn.addEventListener("click", () => {
